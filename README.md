@@ -46,7 +46,6 @@ Bu ağırlıkları ders deneyi için belirledik. Puan, hangi oturumun önce ince
 
 Web senaryosunda ayrıca `cat not.txt` çalıştığı için yedi olay görünür. Bu işlem puan eklemez. TCP deneyinde bağlantıyı kapatan `exit` komutu ise olay olarak sayılmaz.
 
-![Olay günlüğünde arşive girişin 15 ve maaş dosyasını okumanın 50 puan eklediği görülüyor](docs/olay-gunlugu.png)
 
 <details>
 <summary>Aynı altı komutu sanal terminalde görüntüle</summary>

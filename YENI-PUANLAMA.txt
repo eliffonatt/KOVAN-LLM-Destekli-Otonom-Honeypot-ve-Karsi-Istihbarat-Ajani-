@@ -1,0 +1,20 @@
+KOVAN V4 • Yeni puanlama
+
+Klasöre çıkarın. Önceki sunucuyu kapatın. Baslat.bat ile açın, yönetici parolanızı belirleyin
+ve yönetim paneline girin. Sunumdaki altı olay için Trafik.bat dosyasını bir kez çalıştırın.
+
+İşlem               Katkı      İşlem sonrası risk
+whoami              +10        10
+ls                  +10        20
+cd arsiv            +15        35
+pwd                  +5        40
+ls                  +10        50
+cat maas.csv        +50       100
+
+Web panelindeki Yem dosya senaryosu ikinci komuttan sonra ayrıca cat not.txt çalıştırır.
+Bu işlem 0 puandır. Yedi web olayı için son puan yine 100'dür.
+Geçersiz bir klasör değişikliği veya geçersiz dosya okuması puan getirmez.
+90 ve üzeri kritik düzeydir. Her olaydan sonra kayıtlı risk en çok 100 olabilir.
+Ağırlıklar bu ders deneyi için seçildi. Puan olasılık yüzdesi değildir.
+
+Bu paket yeni kurulum içindir. Özel kayıt, anahtar veya kişisel parola içermez.

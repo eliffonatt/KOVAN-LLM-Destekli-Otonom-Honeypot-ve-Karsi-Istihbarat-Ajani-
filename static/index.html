@@ -1,0 +1,26 @@
+<!doctype html><html lang=tr><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Kovan / Savunma merkezi</title><link rel=stylesheet href=/static/style.css>
+<body><main>
+<header><b><i>⬡</i> KOVAN <small> V4</small></b><nav hidden><a href="/">Savunma paneli</a><a target=_blank href="/terminal">Terminal ↗</a><button id=logout>Çıkış</button></nav></header>
+<div id=notice role=status></div>
+<form id=login hidden><label>BİL409　 /　 YEREL LABORATUVAR</label><h1>Yönetici girişi</h1><p>Başlatma sırasında belirlediğiniz parolayı girin.</p><input type=password id=pw required placeholder="Yönetici parolası" autocomplete=current-password><button class=green>Oturumu aç →</button></form>
+<div id=workspace hidden>
+<section><h1 id=title>Operasyon merkezi</h1><div><select id=models aria-label=Model></select> <button id=scan>Modelleri tara</button></div></section>
+<section class=bar><div><select id=scenario aria-label=Senaryo></select> <select hidden id=city aria-label="Sentetik konum"></select></div><button class=green id=play>▷ Senaryoyu çalıştır</button></section>
+<div id=terminal hidden><article><section><b>demo@lab-01</b><button id=fresh>＋ Yeni oturum</button></section><pre id=screen></pre><form id=shell><i>$</i><input id=cmd autocomplete=off placeholder="Komut yazın veya help girin" maxlength=160 autofocus><button>Gönder ↵</button></form><div id=chips></div></article><p>Sanal kabuk • Sadece sentetik veri kullanın. Gerçek işletim sistemi komutları çalıştırılmaz.</p></div>
+<div id=soc hidden>
+<section><div><label>OTURUM</label>　<select id=pick aria-label=Oturum></select> <button id=follow>Canlı izle</button></div><div><button id=finish>Bitir</button> <button id=json>JSON ↓</button> <button id=pdf class=green>İmzalı PDF ↓</button></div></section>
+<div id=alarm></div>
+<div class=grid>
+<article><label>OTURUM RİSKİ</label><h2 id=score></h2><svg id=curve viewBox="0 0 340 100" preserveAspectRatio=none></svg><p id=info></p></article>
+<article><label>KAYNAK KONUMU</label><div id=map></div><p id=location></p></article>
+<article><label>SIK GÖZLEMLER　/　TÜMÜ</label><div id=bars></div><p id=count></p></article>
+</div>
+<article><section><b>Wireshark • TCP 9022</b><div><input type=file id=pcap accept=".pcap,.pcapng,.cap"> <button id=inspect>Kaydı incele</button> <button hidden id=netSave>Ağ JSON ↓</button></div></section>
+<p id=netInfo>Loopback üzerinde tcp port 9022 filtresiyle kayıt başlatın. Trafik.bat çalıştırın, kaydı durdurup PCAPNG dosyasını seçin.</p>
+<div id=netGraph></div><div class=scroll><table><thead><tr><th>No</th><th>Saat</th><th>İstemci</th><th>Yön</th><th>Bayrak</th><th>Bayt / veri</th><th>Olay</th></tr></thead><tbody id=frames></tbody></table></div></article>
+<article><section><b>Davranış profili</b><button id=profile>✧ Ollama ile yorumla</button></section><p id=basic></p><div id=ai></div></article>
+<article><section><b>Olay günlüğü</b><div><input id=q placeholder="Olay veya teknik ara"> <select id=filter><option value="">Tüm seviyeler</option><option>Düşük</option><option>Orta</option><option>Yüksek</option><option>Kritik</option></select></div></section>
+<div class=scroll><table><thead><tr><th>Saat</th><th>Girdi</th><th>Gözlem</th><th>ATT&CK</th><th>Kaynak</th><th>Katkı</th><th>Risk</th></tr></thead><tbody id=events></tbody></table></div></article>
+<article><section><b>Statik ve LLM karşılaştırması</b><div><button id=export hidden>Deney JSON ↓</button> <button id=bench>Deneyi başlat</button></div></section><p>Her modda üç yeni oturumda not.txt okunur ve tekrar istenir. Modelin ilk yüklemesi süreye dahildir.</p><div id=results></div></article>
+<footer>✓ AES-GCM ve HMAC　 /　 GeoIP konumları tahminidir　 /　 Natural Earth</footer>
+</div></div></main><script src=/static/app.js></script>

@@ -1,0 +1,67 @@
+# KOVAN • Yerel ayarlar ve kimlik bilgileri
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+.env/
+.envrc
+.netrc
+.npmrc
+.pypirc
+credentials.json
+secrets.json
+service-account.json
+
+# Kuruluma özel anahtar kasası, sertifika ve olay günlüğü
+private/
+vault.bin
+kovan.cer
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+id_ecdsa
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# Ağ yakalamaları, indirilen raporlar ve lisanslı konum verileri
+*.pcap
+*.pcapng
+*.cap
+*.mmdb
+Kovan-*.pdf
+Kovan-*.json
+Wireshark-Kovan.json
+Deney.json
+KovanV4*.zip
+
+# Python çalışma ortamı ve derleme önbellekleri
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Düzenleyici ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

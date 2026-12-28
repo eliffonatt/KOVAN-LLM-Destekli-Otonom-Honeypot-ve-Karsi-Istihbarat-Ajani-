@@ -7,7 +7,6 @@ Bir bağlantı kaydı, bir kullanıcının sunucuya ne zaman bağlandığını g
 
 KOVAN, bu iki davranışı ayırt etmek için geliştirdiğimiz yerel bir **tuzak sistemdir (honeypot)**. Kullanıcı sanal bir dosya sisteminde gezinirken KOVAN her işlemi kaydeder, oturumun risk puanını günceller ve kritik eşiğe ulaşıldığında uyarı verir. Wireshark ile dosya içeriğinin istemciye gönderildiğini kontrol edebilir, Ollama ile oturum hakkında Türkçe bir güvenlik yorumu alabilirsiniz.
 
-![KOVAN yönetim panelinde kritik uyarı, 100 puanlık risk grafiği ve yerel bağlantı bilgisi](docs/kovan-panel.png)
 
 *Altı komutluk TCP deneyinin sonunda KOVAN, yem dosyasının okunduğunu bildirir.*
 
@@ -50,7 +49,6 @@ Web senaryosunda ayrıca `cat not.txt` çalıştığı için yedi olay görünü
 <details>
 <summary>Aynı altı komutu sanal terminalde görüntüle</summary>
 
-![Sanal terminalde arşive giriş, dosya listesi ve iki yapay maaş kaydı](docs/sanal-terminal.png)
 
 </details>
 
